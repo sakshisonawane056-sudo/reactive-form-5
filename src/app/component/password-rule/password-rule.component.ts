@@ -22,4 +22,8 @@ export class PasswordRuleComponent implements OnInit {
     };
    }
 
+   get allRulesValid() {
+  return Object.values(this.passwordRules).every(value => value);
+}
+
 }
